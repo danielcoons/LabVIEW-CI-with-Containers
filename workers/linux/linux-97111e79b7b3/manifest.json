@@ -4,15 +4,15 @@
   "version": "linux-97111e79b7b3",
   "labview_version": "2026",
   "base_image": "nationalinstruments/labview:latest-linux",
-  "base_digest": "ghcr.io/danielcoons/labview-ci-with-containers-labview@sha256:9dba0b5a7c6e9e779a24ca82808659cf104e0f1ca6838b6ed08b794f1e3d5c95",
+  "base_digest": "ghcr.io/danielcoons/labview-ci-with-containers-labview@sha256:d117fe140d90beb16c776dee683d6bc435bc407083eb639b8fa93141fe36d4a9",
   "seed_image": "",
   "seed_digest": "",
   "worker_layer": "",
   "copied_from_base": false,
   "image_ref": "ghcr.io/danielcoons/labview-ci-with-containers-labview:linux-97111e79b7b3",
-  "build_date": "2026-12-01T22:35:18Z",
+  "build_date": "2027-01-01T12:30:53Z",
   "git_sha": "d2e8e2806db14819bcd5d12b541ed5567ff07a86",
-  "run_url": "https://github.com/danielcoons/LabVIEW-CI-with-Containers/actions/runs/46758221982",
+  "run_url": "https://github.com/danielcoons/LabVIEW-CI-with-Containers/actions/runs/53137005374",
   "vipc": [
     {
       "file": "Dependencies.vipc",
